@@ -1,0 +1,39 @@
+Portfolio content — Chaya Kallimakula Jaiprakash
+
+SITE CONFIG (`src/config/site.ts`)
+- CONTACT_EMAIL: chayakj9@gmail.com
+- RESUME_PATH: `/resume.pdf` (add candidate resume PDF)
+
+ASSETS
+- Profile photo: `public/Chaya-Kallimakula-Jaiprakash_Profile.png`
+- OG preview: `public/Chaya-Kallimakula-Jaiprakash_Preview.png` (PENDING — replace with 1200×630 banner)
+- Favicon: `public/favicon.svg` (CK monogram)
+- Company logos: `virtusa.png`, `exl.png`, `Tata_Consultancy_Services_old_logo.svg.png`
+- Project image: `image.png` (Finsec fraud prevention)
+
+HERO
+- Name: Chaya Kallimakula Jaiprakash
+- Title: Financial Analyst
+- CTAs: View Projects, Download Resume
+
+EXPERIENCE
+- Virtusa — Technology Business Consultant (Apr 2022 – Jun 2023)
+- EXL Services — Senior Tax Analyst (Dec 2016 – Apr 2018)
+- TCS (Deutsche Bank, JPMorgan) — Business Analyst (Aug 2014 – Dec 2016)
+
+PROJECTS (`src/components/ProjectsSection.tsx` — classic template layout)
+- Finsec: AI-Based Fraud & Risk Detection System
+- Card grid with image, subtitle, highlights, skills badges
+
+EDUCATION
+- MSc Financial Technology, Dublin Business School (Aug 2018 – 2026)
+- B.Com Finance and Accounts, CMR Institute (2014 – 2018)
+
+DEPLOYMENT
+- Netlify: `npm run build`, publish `dist`
+- Repo name: `chaya-kallimakula-jaiprakash_portfolio`
+- Site name: `chaya-kallimakula-jaiprakash` → https://chaya-kallimakula-jaiprakash.netlify.app
+
+PENDING
+- Replace OG preview image with proper 1200×630 banner
+- Confirm MSc start date (resume lists Aug 2018 – 2026)
