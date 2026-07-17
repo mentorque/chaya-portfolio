@@ -27,7 +27,7 @@ const AboutSection = () => {
           <div className="grid lg:grid-cols-3 gap-12">
             <div className="lg:col-span-2 space-y-5 text-base text-muted-foreground leading-relaxed">
               <p>
-                Financial analyst candidate with 6+ years of experience in banking, financial services, and technology
+                Financial analyst with 6+ years of experience in banking, financial services, and technology
                 consulting, combining strong business analysis, data-driven reporting, and stakeholder management. I bring
                 expertise in requirements gathering, process optimization, and regulatory compliance, with hands-on skills
                 in SQL, Python, Power BI, and advanced Excel.
