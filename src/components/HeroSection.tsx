@@ -35,11 +35,11 @@ const HeroSection = () => {
         </h1>
 
         <p className="text-lg md:text-xl text-white/95 mb-6 max-w-2xl mx-auto font-medium animate-slide-up">
-          Financial Analyst
+          Financial Business Analyst
         </p>
 
         <p className="text-base md:text-lg text-white/80 mb-10 max-w-2xl mx-auto leading-relaxed animate-slide-up px-2">
-          Financial analyst with 6+ years in banking, financial services, and technology consulting,
+          Financial business analyst with 6+ years in banking, financial services, and technology consulting,
           combining business analysis, data-driven reporting, and regulatory compliance expertise.
         </p>
 

@@ -7,9 +7,8 @@ const EducationSection = () => {
     {
       institution: "Dublin Business School, Ireland",
       degree: "MSc Financial Technology",
-      dates: "Aug 2018 – 2026",
+      dates: "Sep 2024 – 2025",
       coursework: [
-        "Currently pursuing",
         "Financial Technology",
         "Data-focused environments",
       ],
@@ -17,7 +16,7 @@ const EducationSection = () => {
     {
       institution: "CMR Institute of Management Science, India",
       degree: "Bachelor of Commerce (Finance and Accounts)",
-      dates: "2014 – 2018",
+      dates: "2011 – 2014",
       coursework: ["Finance", "Accounts", "Business Fundamentals"],
     },
   ];
